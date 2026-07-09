@@ -41,8 +41,10 @@
     </td>
     <td width="36" align="center">🔵</td>
     <td>
-      <strong><a href="https://www.wanmei.com/">完美世界</a></strong><br/>
-      <strong>AI Application Intern</strong> · Beijing<br/>
+      <a href="https://www.wanmei.com/"><span style="color:#0969da; font-size:18px;"><strong>完美世界</strong></span></a>
+      <span style="color:#8c959f;"> ｜ </span>
+      <strong>AI Application Intern</strong><br/>
+      <sub>Beijing</sub><br/>
       <br/>
       Worked on AI-powered education products including <strong>小墨作文 APP</strong> and <strong>洪恩识字量测评小程序</strong>, exploring practical AI application workflows for learning scenarios.
     </td>
@@ -54,8 +56,10 @@
     </td>
     <td align="center">🟣</td>
     <td>
-      <strong><a href="https://bdnrc.org.cn">北京数原数字化城市研究中心</a></strong><br/>
-      <strong>Frontend Development Intern</strong> · Beijing<br/>
+      <a href="https://bdnrc.org.cn"><span style="color:#0969da; font-size:18px;"><strong>北京数原数字化城市研究中心</strong></span></a>
+      <span style="color:#8c959f;"> ｜ </span>
+      <strong>Frontend Development Intern</strong><br/>
+      <sub>Beijing</sub><br/>
       <br/>
       Contributed to the <a href="https://universe.bdnrc.org.cn/"><strong>3DSaas platform</strong></a>, focusing on frontend development for digital city scenarios, and built data visualization screens including a <strong>Beijing West Railway Station dashboard</strong>.
     </td>
