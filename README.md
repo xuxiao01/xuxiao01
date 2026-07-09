@@ -36,53 +36,36 @@
 <table>
   <tr>
     <td width="150" align="center">
-      <strong>2026.06 - Now</strong><br/>
-      <sub>AI Builder Era</sub>
+      <strong>2026.05 - Now</strong><br/>
+      <sub>AI Application</sub>
     </td>
     <td width="36" align="center">🔵</td>
     <td>
-      <strong><a href="https://example.com">Company / Lab Name</a></strong><br/>
-      <strong>AI Full-stack Intern</strong> · Beijing / Remote<br/>
+      <strong><a href="https://www.wanmei.com/">完美世界</a></strong><br/>
+      <strong>AI Application Intern</strong> · Beijing<br/>
       <br/>
-      <img src="https://img.shields.io/badge/AI%20Workflow-4F46E5?style=flat-square" alt="AI Workflow" />
-      <img src="https://img.shields.io/badge/Full--stack-16A34A?style=flat-square" alt="Full-stack" />
-      <img src="https://img.shields.io/badge/Product-F97316?style=flat-square" alt="Product" />
+      <img src="https://img.shields.io/badge/AI%20Application-4F46E5?style=flat-square" alt="AI Application" />
+      <img src="https://img.shields.io/badge/Mobile%20Product-16A34A?style=flat-square" alt="Mobile Product" />
+      <img src="https://img.shields.io/badge/Education%20Tech-F97316?style=flat-square" alt="Education Tech" />
       <br/><br/>
-      Built AI-powered product features, connected frontend experience with backend services, and explored agent workflows for real user tasks.
+      Worked on AI-powered education products including 小墨作文 APP and 洪恩识字量测评小程序, exploring practical AI application workflows for learning scenarios.
     </td>
   </tr>
   <tr>
     <td align="center">
       <strong>2025.10 - 2026.03</strong><br/>
-      <sub>Product Practice</sub>
+      <sub>Frontend Development</sub>
     </td>
     <td align="center">🟣</td>
     <td>
-      <strong><a href="https://example.com">Company / Project Name</a></strong><br/>
-      <strong>Frontend / Product Intern</strong> · Beijing<br/>
+      <strong><a href="https://bdnrc.org.cn">北京数原数字化城市研究中心</a></strong><br/>
+      <strong>Frontend Development Intern</strong> · Beijing<br/>
       <br/>
       <img src="https://img.shields.io/badge/Frontend-3178C6?style=flat-square" alt="Frontend" />
-      <img src="https://img.shields.io/badge/UX%20Taste-F97316?style=flat-square" alt="UX Taste" />
-      <img src="https://img.shields.io/badge/Iteration-06B6D4?style=flat-square" alt="Iteration" />
+      <img src="https://img.shields.io/badge/3D%20SaaS-7C3AED?style=flat-square" alt="3D SaaS" />
+      <img src="https://img.shields.io/badge/Data%20Dashboard-06B6D4?style=flat-square" alt="Data Dashboard" />
       <br/><br/>
-      Worked on user-facing product pages, improved interaction details, and turned vague requirements into clearer product flows.
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>2024.09 - Now</strong><br/>
-      <sub>Graduate Study</sub>
-    </td>
-    <td align="center">🟢</td>
-    <td>
-      <strong><a href="https://example.com">University Name</a></strong><br/>
-      <strong>Master's Student in Computer Science</strong><br/>
-      <br/>
-      <img src="https://img.shields.io/badge/CS-111827?style=flat-square" alt="Computer Science" />
-      <img src="https://img.shields.io/badge/Research-7C3AED?style=flat-square" alt="Research" />
-      <img src="https://img.shields.io/badge/Systems-0F766E?style=flat-square" alt="Systems" />
-      <br/><br/>
-      Studying computer science while building projects around AI tools, productized agents, and full-stack applications.
+      Contributed to the <a href="https://universe.bdnrc.org.cn/">3DSaas platform</a>, with frontend work around digital city scenarios, and built data visualization screens including a Beijing West Railway Station dashboard.
     </td>
   </tr>
 </table>
