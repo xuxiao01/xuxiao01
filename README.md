@@ -1,39 +1,109 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+xuxiao.;AI+Product+Builder.;Full-stack+Developer.;Building+useful+tools+with+agents." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=2600&pause=900&center=true&vCenter=true&width=720&height=70&lines=Hi%2C+I%27m+xuxiao.;AI+Full-stack+Engineer." alt="Typing SVG" />
 </p>
 
-# Hey there, I'm xuxiao
+<h1 align="center">Hi there, I'm xuxiao 👋</h1>
 
-AI Product Builder | Full-stack Developer | Agent Workflow Explorer
+<p align="center">
+  🎓 <strong>CS Master's Student</strong> · 🤖 <strong>AI Full-stack Developer</strong> · 🎨 <strong>Product-minded Builder</strong>
+</p>
 
-I like turning vague ideas, repeated friction, and messy workflows into practical products.
+<p align="center">
+  📍 Beijing · 🧠 ENTJ · ⚡ Building AI-powered projects with product taste
+</p>
 
----
+<p align="center">
+  I like turning vague ideas, repeated friction, and messy workflows into useful products.
+</p>
 
-## About Me
-
-- Building AI-powered tools that move from idea to usable product
-- Exploring agent workflows, full-stack applications, and productized AI
-- Interested in small tools that solve real problems instead of staying as demos
-- Currently sharpening my product sense, engineering taste, and shipping rhythm
-
----
-
-## What I Keep Exploring
-
-- Productized AI beyond the chat box
-- Agent workflows that help people complete real tasks
-- Full-stack products with clear user flows
-- Tools that reduce repeated manual work
-- Documentation systems for human-AI collaboration
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=AI&message=Full-stack&color=4F46E5&style=for-the-badge" alt="AI Full-stack" />
+  <img src="https://img.shields.io/static/v1?label=Product&message=Taste&color=F97316&style=for-the-badge" alt="Product Taste" />
+  <img src="https://img.shields.io/static/v1?label=Build&message=With%20AI&color=16A34A&style=for-the-badge" alt="Build With AI" />
+</p>
 
 ---
 
-## Projects
+## 👋 About Me
 
-### Built & Usable
+<p>
+  🎓 CS master's student based in Beijing, building at the intersection of AI, full-stack engineering, and product design.
+  I care about useful workflows, polished interaction, and shipping ideas into products people can actually use.
+</p>
 
-#### Project One
+## 🧭 Experience Timeline
+
+<table>
+  <tr>
+    <td width="150" align="center">
+      <strong>2026.06 - Now</strong><br/>
+      <sub>AI Builder Era</sub>
+    </td>
+    <td width="36" align="center">🔵</td>
+    <td>
+      <strong><a href="https://example.com">Company / Lab Name</a></strong><br/>
+      <strong>AI Full-stack Intern</strong> · Beijing / Remote<br/>
+      <br/>
+      <img src="https://img.shields.io/badge/AI%20Workflow-4F46E5?style=flat-square" alt="AI Workflow" />
+      <img src="https://img.shields.io/badge/Full--stack-16A34A?style=flat-square" alt="Full-stack" />
+      <img src="https://img.shields.io/badge/Product-F97316?style=flat-square" alt="Product" />
+      <br/><br/>
+      Built AI-powered product features, connected frontend experience with backend services, and explored agent workflows for real user tasks.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>2025.10 - 2026.03</strong><br/>
+      <sub>Product Practice</sub>
+    </td>
+    <td align="center">🟣</td>
+    <td>
+      <strong><a href="https://example.com">Company / Project Name</a></strong><br/>
+      <strong>Frontend / Product Intern</strong> · Beijing<br/>
+      <br/>
+      <img src="https://img.shields.io/badge/Frontend-3178C6?style=flat-square" alt="Frontend" />
+      <img src="https://img.shields.io/badge/UX%20Taste-F97316?style=flat-square" alt="UX Taste" />
+      <img src="https://img.shields.io/badge/Iteration-06B6D4?style=flat-square" alt="Iteration" />
+      <br/><br/>
+      Worked on user-facing product pages, improved interaction details, and turned vague requirements into clearer product flows.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>2024.09 - Now</strong><br/>
+      <sub>Graduate Study</sub>
+    </td>
+    <td align="center">🟢</td>
+    <td>
+      <strong><a href="https://example.com">University Name</a></strong><br/>
+      <strong>Master's Student in Computer Science</strong><br/>
+      <br/>
+      <img src="https://img.shields.io/badge/CS-111827?style=flat-square" alt="Computer Science" />
+      <img src="https://img.shields.io/badge/Research-7C3AED?style=flat-square" alt="Research" />
+      <img src="https://img.shields.io/badge/Systems-0F766E?style=flat-square" alt="Systems" />
+      <br/><br/>
+      Studying computer science while building projects around AI tools, productized agents, and full-stack applications.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔭 What I Keep Exploring
+
+- 🤖 Productized AI beyond the chat box
+- 🧩 Agent workflows that help people complete real tasks
+- 🛠️ Full-stack products with clear user flows
+- ⚙️ Tools that reduce repeated manual work
+- 📝 Documentation systems for human-AI collaboration
+
+---
+
+## 🚀 Projects
+
+### ✅ Built & Usable
+
+#### 🧪 Project One
 
 A practical tool for solving a real workflow problem.
 
@@ -41,7 +111,7 @@ A practical tool for solving a real workflow problem.
 - Usable product flow
 - Full-stack or agent-powered implementation
 
-#### Project Two
+#### ✨ Project Two
 
 Another product, experiment, or tool worth showing.
 
@@ -49,17 +119,17 @@ Another product, experiment, or tool worth showing.
 - Why it matters
 - What you built
 
-### Evolving Ideas
+### 🌱 Evolving Ideas
 
-#### AI / Agent Prototype
+#### 🤖 AI / Agent Prototype
 
 An exploration of AI interaction, tool calling, structured generation, or workflow automation.
 
 ---
 
-## Tech Stack
+## ⚙️ Tech Stack
 
-### Main Stack
+### 🧱 Main Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -68,7 +138,7 @@ An exploration of AI interaction, tool calling, structured generation, or workfl
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### Tools & Workflow
+### 🧰 Tools & Workflow
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -77,13 +147,13 @@ An exploration of AI interaction, tool calling, structured generation, or workfl
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
-- AI full-stack development
-- Agentic workflows and practical automation
-- Shipping useful products from fuzzy ideas
-- Building a personal portfolio that shows both taste and execution
+- 🤖 AI full-stack development
+- 🧠 Agentic workflows and practical automation
+- 🚢 Shipping useful products from fuzzy ideas
+- 🎨 Building a personal portfolio that shows both taste and execution
 
 ---
 
-> Building practical AI tools from real-life friction.
+> ✨ Building practical AI tools from real-life friction.
