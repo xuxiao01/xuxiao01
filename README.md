@@ -72,29 +72,43 @@
 
 ### Featured Projects
 
-#### Weekly Lab + xuxiao-api
-
-A full-stack personal weekly-report publishing system: a Vue 3 presentation-style frontend for browsing and publishing Markdown reports, paired with a reusable Express / PostgreSQL backend that provides authentication and API foundations for future product modules.
-
-- [weekly-lab](https://github.com/xuxiao01/weekly-lab) · Vue 3, TypeScript, Vite, GSAP, Naive UI
-- [xuxiao-api](https://github.com/xuxiao01/xuxiao-api) · Node.js, Express, TypeScript, PostgreSQL, Prisma, JWT
-- Features: PPT-like report browsing, Markdown import, login/register, workbench publishing, and API-ready backend architecture
-
-#### Career Copilot + resume-matcher-mcp
-
-An AI-powered job-search assistant platform connected to a local MCP server, designed to read resume and job-description markdown files by direction and support structured resume/JD matching workflows.
-
-- [career-copilot](https://github.com/xuxiao01/career-copilot) · Next.js App Router, TypeScript, Tailwind, Zhipu AI
-- [resume-matcher-mcp](https://github.com/xuxiao01/resume-matcher-mcp) · Node.js, TypeScript, MCP stdio server
-- Features: frontend/backend job-search interface, local MCP tools, resume/JD retrieval, and AI-assisted career workflow exploration
-
-#### ai-dev-kit
-
-A TypeScript CLI toolkit for installing reusable AI development resources into projects, currently focused on Cursor Rules and Cursor Commands for repeatable human-AI collaboration workflows.
-
-- [ai-dev-kit](https://github.com/xuxiao01/ai-dev-kit) · TypeScript, Node.js, Commander, tsup, pnpm
-- Usage: `npx @xuxiao-dev/ai-dev-kit cursor add --all`
-- Features: list/install Cursor resources, add single rules or commands, skip existing files by default, and support forced overwrite when needed
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🧪 <a href="https://github.com/xuxiao01/weekly-lab">Weekly Lab</a></h3>
+      <p>
+        A full-stack weekly-report publishing system with PPT-like browsing, Markdown import, login/register, and workbench publishing.
+      </p>
+      <ul>
+        <li><a href="https://github.com/xuxiao01/weekly-lab">weekly-lab</a> · Vue 3 / TypeScript / GSAP</li>
+        <li><a href="https://github.com/xuxiao01/xuxiao-api">xuxiao-api</a> · Express / PostgreSQL / Prisma</li>
+        <li>Frontend showcase + reusable backend API foundation</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">💼 <a href="https://github.com/xuxiao01/career-copilot">Career Copilot</a></h3>
+      <p>
+        An AI-powered job-search assistant connected to a local MCP server for structured resume and job-description matching workflows.
+      </p>
+      <ul>
+        <li><a href="https://github.com/xuxiao01/career-copilot">career-copilot</a> · Next.js / TypeScript / Tailwind</li>
+        <li><a href="https://github.com/xuxiao01/resume-matcher-mcp">resume-matcher-mcp</a> · MCP stdio server</li>
+        <li>Resume/JD retrieval + AI-assisted career workflow</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🛠️ <a href="https://github.com/xuxiao01/ai-dev-kit">ai-dev-kit</a></h3>
+      <p>
+        A TypeScript CLI toolkit for installing reusable AI development resources, Cursor Rules, and Cursor Commands into projects.
+      </p>
+      <ul>
+        <li><a href="https://github.com/xuxiao01/ai-dev-kit">ai-dev-kit</a> · Node.js / Commander / tsup</li>
+        <li><code>npx @xuxiao-dev/ai-dev-kit cursor add --all</code></li>
+        <li>Reusable human-AI collaboration workflow resources</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
