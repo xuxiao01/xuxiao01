@@ -33,19 +33,34 @@
 
 ## 🧭 Experience Timeline
 
-> ### ▸ 2026.05 - Now · [完美世界](https://www.wanmei.com/)
-> **AI Application Intern** · Beijing  
-> `AI Application` `Education Tech` `Mobile Product`
->
-> Worked on AI-powered education products, including **小墨作文 APP** and **洪恩识字量测评小程序**, exploring practical AI application workflows for learning scenarios.
-
-<br/>
-
-> ### ▸ 2025.10 - 2026.03 · [北京数原数字化城市研究中心](https://bdnrc.org.cn)
-> **Frontend Development Intern** · Beijing  
-> `Frontend` `3D SaaS` `Data Visualization`
->
-> Contributed to the [**3DSaas platform**](https://universe.bdnrc.org.cn/), focusing on frontend development for digital city scenarios, and built data visualization screens including a **Beijing West Railway Station dashboard**.
+<table>
+  <tr>
+    <td width="150" align="center">
+      <strong>2026.05 - Now</strong><br/>
+      <sub>AI Application</sub>
+    </td>
+    <td width="36" align="center">🔵</td>
+    <td>
+      <strong><a href="https://www.wanmei.com/">完美世界</a></strong><br/>
+      <strong>AI Application Intern</strong> · Beijing<br/>
+      <br/>
+      Worked on AI-powered education products including <strong>小墨作文 APP</strong> and <strong>洪恩识字量测评小程序</strong>, exploring practical AI application workflows for learning scenarios.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>2025.10 - 2026.03</strong><br/>
+      <sub>Frontend Development</sub>
+    </td>
+    <td align="center">🟣</td>
+    <td>
+      <strong><a href="https://bdnrc.org.cn">北京数原数字化城市研究中心</a></strong><br/>
+      <strong>Frontend Development Intern</strong> · Beijing<br/>
+      <br/>
+      Contributed to the <a href="https://universe.bdnrc.org.cn/"><strong>3DSaas platform</strong></a>, focusing on frontend development for digital city scenarios, and built data visualization screens including a <strong>Beijing West Railway Station dashboard</strong>.
+    </td>
+  </tr>
+</table>
 
 ---
 
