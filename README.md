@@ -33,42 +33,19 @@
 
 ## 🧭 Experience Timeline
 
-<table>
-  <tr>
-    <td width="150" align="center">
-      <strong>2026.05 - Now</strong><br/>
-      <sub>AI Application</sub>
-    </td>
-    <td width="36" align="center">🔵</td>
-    <td>
-      <strong><a href="https://www.wanmei.com/">完美世界</a></strong><br/>
-      <strong>AI Application Intern</strong> · Beijing<br/>
-      <br/>
-      <img src="https://img.shields.io/badge/AI%20Application-4F46E5?style=flat-square" alt="AI Application" />
-      <img src="https://img.shields.io/badge/Mobile%20Product-16A34A?style=flat-square" alt="Mobile Product" />
-      <img src="https://img.shields.io/badge/Education%20Tech-F97316?style=flat-square" alt="Education Tech" />
-      <br/><br/>
-      Worked on AI-powered education products including 小墨作文 APP and 洪恩识字量测评小程序, exploring practical AI application workflows for learning scenarios.
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>2025.10 - 2026.03</strong><br/>
-      <sub>Frontend Development</sub>
-    </td>
-    <td align="center">🟣</td>
-    <td>
-      <strong><a href="https://bdnrc.org.cn">北京数原数字化城市研究中心</a></strong><br/>
-      <strong>Frontend Development Intern</strong> · Beijing<br/>
-      <br/>
-      <img src="https://img.shields.io/badge/Frontend-3178C6?style=flat-square" alt="Frontend" />
-      <img src="https://img.shields.io/badge/3D%20SaaS-7C3AED?style=flat-square" alt="3D SaaS" />
-      <img src="https://img.shields.io/badge/Data%20Dashboard-06B6D4?style=flat-square" alt="Data Dashboard" />
-      <br/><br/>
-      Contributed to the <a href="https://universe.bdnrc.org.cn/">3DSaas platform</a>, with frontend work around digital city scenarios, and built data visualization screens including a Beijing West Railway Station dashboard.
-    </td>
-  </tr>
-</table>
+> ### ▸ 2026.05 - Now · [完美世界](https://www.wanmei.com/)
+> **AI Application Intern** · Beijing  
+> `AI Application` `Education Tech` `Mobile Product`
+>
+> Worked on AI-powered education products, including **小墨作文 APP** and **洪恩识字量测评小程序**, exploring practical AI application workflows for learning scenarios.
+
+<br/>
+
+> ### ▸ 2025.10 - 2026.03 · [北京数原数字化城市研究中心](https://bdnrc.org.cn)
+> **Frontend Development Intern** · Beijing  
+> `Frontend` `3D SaaS` `Data Visualization`
+>
+> Contributed to the [**3DSaas platform**](https://universe.bdnrc.org.cn/), focusing on frontend development for digital city scenarios, and built data visualization screens including a **Beijing West Railway Station dashboard**.
 
 ---
 
