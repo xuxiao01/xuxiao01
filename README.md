@@ -68,41 +68,33 @@
 
 ---
 
-## 🔭 What I Keep Exploring
-
-- 🤖 Productized AI beyond the chat box
-- 🧩 Agent workflows that help people complete real tasks
-- 🛠️ Full-stack products with clear user flows
-- ⚙️ Tools that reduce repeated manual work
-- 📝 Documentation systems for human-AI collaboration
-
----
-
 ## 🚀 Projects
 
-### ✅ Built & Usable
+### Featured Projects
 
-#### 🧪 Project One
+#### Weekly Lab + xuxiao-api
 
-A practical tool for solving a real workflow problem.
+A full-stack personal weekly-report publishing system: a Vue 3 presentation-style frontend for browsing and publishing Markdown reports, paired with a reusable Express / PostgreSQL backend that provides authentication and API foundations for future product modules.
 
-- Clear user problem
-- Usable product flow
-- Full-stack or agent-powered implementation
+- [weekly-lab](https://github.com/xuxiao01/weekly-lab) · Vue 3, TypeScript, Vite, GSAP, Naive UI
+- [xuxiao-api](https://github.com/xuxiao01/xuxiao-api) · Node.js, Express, TypeScript, PostgreSQL, Prisma, JWT
+- Features: PPT-like report browsing, Markdown import, login/register, workbench publishing, and API-ready backend architecture
 
-#### ✨ Project Two
+#### Career Copilot + resume-matcher-mcp
 
-Another product, experiment, or tool worth showing.
+An AI-powered job-search assistant platform connected to a local MCP server, designed to read resume and job-description markdown files by direction and support structured resume/JD matching workflows.
 
-- What it does
-- Why it matters
-- What you built
+- [career-copilot](https://github.com/xuxiao01/career-copilot) · Next.js App Router, TypeScript, Tailwind, Zhipu AI
+- [resume-matcher-mcp](https://github.com/xuxiao01/resume-matcher-mcp) · Node.js, TypeScript, MCP stdio server
+- Features: frontend/backend job-search interface, local MCP tools, resume/JD retrieval, and AI-assisted career workflow exploration
 
-### 🌱 Evolving Ideas
+#### ai-dev-kit
 
-#### 🤖 AI / Agent Prototype
+A TypeScript CLI toolkit for installing reusable AI development resources into projects, currently focused on Cursor Rules and Cursor Commands for repeatable human-AI collaboration workflows.
 
-An exploration of AI interaction, tool calling, structured generation, or workflow automation.
+- [ai-dev-kit](https://github.com/xuxiao01/ai-dev-kit) · TypeScript, Node.js, Commander, tsup, pnpm
+- Usage: `npx @xuxiao-dev/ai-dev-kit cursor add --all`
+- Features: list/install Cursor resources, add single rules or commands, skip existing files by default, and support forced overwrite when needed
 
 ---
 
