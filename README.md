@@ -46,15 +46,15 @@
       <strong>AI Application Intern</strong><br/>
       <sub><span style="color:#8c959f;">Base: Beijing</span></sub><br/>
       <br/>
-      <strong>🧪 Viewport Lab</strong> · 多视口兼容性巡检 + 浏览器 Agent 闭环
+      <strong>🧪 视口实验室</strong> · Multi-viewport compatibility inspection + browser Agent loop
       <ul>
-        <li>17 组逻辑视口批量截图 / 重跑，每设备隔离上下文，构建「观察—决策—执行—反馈」闭环。</li>
+        <li>17 logical viewports with batch screenshots / retries, isolated context per device, building an "observe–decide–execute–feedback" loop.</li>
       </ul>
-      <strong>📚 核心业务交付</strong> · 教育 App H5 / UniApp / 原生小程序
+      <strong>📚 Production Delivery</strong> · App H5 / UniApp / native mini-programs
       <ul>
-        <li><strong>小墨作文 App</strong>：负责 H5 小游戏模块，完成 4 款互动游戏，按容器尺寸动态适配手机 / Pad。</li>
-        <li><strong>洪恩识字量大挑战</strong>：建设 H5 / 微信小程序同源应用，收口 TTS / 登录 / 胶囊等平台差异。</li>
-        <li><strong>洪恩识字量测评</strong>：分包 + 构建脚本优化，源字表运行时数据 <strong>2.40 MB → 861.1 KB（-65%）</strong>。</li>
+        <li><strong>小墨作文 App</strong>: Led the H5 mini-game module, shipped 4 interactive games, container-size driven layout adapting to phone / Pad.</li>
+        <li><strong>洪恩识字量大挑战</strong>: Built H5 / WeChat Mini Program isomorphic app via UniApp, abstracting TTS / login / capsule / safe-area platform differences.</li>
+        <li><strong>洪恩识字量测评</strong>: Sub-package preloading + Node.js build script, runtime data compressed <strong>2.40 MB → 861.1 KB (-65%)</strong>.</li>
       </ul>
     </td>
   </tr>
